@@ -2,4 +2,15 @@
 ## Imagem do jogo
 ![Capa do jogo](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/capa.png)<br>
 ## Gameplay
-- O jogador controla o Pac-man e tem como objetivo comer todas as pastilhas dentro do labirinto enquanto foge dos fantasmas Blink, Pinky, Inky e Clyde. Durante o jogo aparece em alguns  cantos no mapa pastilhas especiais, que ao come-la  o jogador poderá caçar os fantasmas.
+- O jogador controla o Pac-man e tem como objetivo comer todas as pastilhas dentro do labirinto enquanto foge dos fantasmas Blink, Pinky, Inky e Clyde. Durante o jogo aparece em alguns  cantos no mapa pastilhas especiais, que ao come-la  o jogador poderá caçar os fantasmas.<br>
+
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/gameplay1.png)<br>
+## Frutas
+- As frutas aparecem em certo determinado tempo e assim que você come ganhas pontos de acordo com seu nível: Cereja-100, Morango-300, Laranja-500, Maça-700.<br>
+
+![fruta 1](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta1.png)<br>
+![fruta 2](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta2.png)<br>
+![fruta 3](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta3.png)<br>
+![fruta 4](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta4.png)<br>
+
+
