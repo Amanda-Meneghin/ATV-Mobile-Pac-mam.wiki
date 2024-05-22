@@ -22,3 +22,13 @@ Este protótipo irá apresentar as seguintes informações:
 - Nesta tela irá falar sobre as frutas presentes no jogo que te da pontos extras ao come-las.<br>
 
 ![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/Frutas.jpeg)<br> 
+
+# Historia 
+- Nesta tela irá falar um pouco da sua origem.
+
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/Historia.jpeg)<br>
+
+# Jogabilidade/Estratégias
+- Nesta tela irá falar um pouco do objetivo geral e algumas estratégias a aderir.
+
+https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/jogabilidade.jpeg<br>
