@@ -16,7 +16,7 @@ Este protótipo irá apresentar as seguintes informações:
 # Personagens
 - Nesta tela vai falar sobre os personagens do jogo e sua mecânica.<br>
 
-![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/personagens.jpeg)<br> 
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/Personagens.jpeg)<br> 
 
 # Frutas
 - Nesta tela irá falar sobre as frutas presentes no jogo que te da pontos extras ao come-las.<br>
