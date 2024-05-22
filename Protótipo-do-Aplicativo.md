@@ -4,14 +4,14 @@ Este protótipo irá apresentar as seguintes informações:
 - Frutas
 ## Telas
 # Menu principal
-- Temos a primeira tela, o menu que ao clicar no Press-start irá para a tela inicial.<br>
+- Temos a primeira tela, o menu que ao clicar no Play irá para a tela inicial.<br>
 
-![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/telainicial1.png)<br>
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/capa.jpeg)<br>
 
 # Tela inicial
-- nesta tela ao clicar nos três retângulos irá ter acesso as informações dos personagens, historia e frutas.<br>
+- nesta tela ao clicar nos três retângulos irá ter acesso as informações dos personagens, historia, frutas e estratégias/Jogabilidade.<br>
 
-![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/telainicial2.png)<br>
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/Menu.jpeg)<br>
 
 # Personagens
 - Nesta tela vai falar sobre os personagens do jogo e sua mecânica.<br>
@@ -21,4 +21,4 @@ Este protótipo irá apresentar as seguintes informações:
 # Frutas
 - Nesta tela irá falar sobre as frutas presentes no jogo que te da pontos extras ao come-las.<br>
 
-![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/frutas.jpeg)<br> 
+![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/Frutas.jpeg)<br> 
