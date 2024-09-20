@@ -82,5 +82,8 @@
 
 ![Diagrama](https://github.com/user-attachments/assets/b7846b04-8de9-41da-b0db-97b1f05fd51d)
 
-## Vídeo
+## Link do Vídeo
 
+- Link do vídeo do App funcionando.
+
+- https://youtube.com/shorts/5dLLhe3_KPY?feature=share
