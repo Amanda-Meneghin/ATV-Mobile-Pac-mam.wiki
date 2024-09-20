@@ -11,6 +11,6 @@
 ![WhatsApp Image 2024-09-13 at 15 38 16 (2)](https://github.com/user-attachments/assets/63e723a4-70ad-4886-86c9-7cac64f44faa)<br>
 ![WhatsApp Image 2024-09-13 at 15 38 17 (1)](https://github.com/user-attachments/assets/e3d54996-aeb1-4ced-99f2-bac6b1044472)<br>
 ![WhatsApp Image 2024-09-13 at 15 38 16 (3)](https://github.com/user-attachments/assets/9a9418d9-bfb0-4623-919f-79d6ff8c63df)<br>
-![fruta 4](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta4.png)<br>
+![WhatsApp Image 2024-09-13 at 15 38 17](https://github.com/user-attachments/assets/c7e23175-266e-41fb-85f3-eb8dfcb458f9)<br>
 
 
