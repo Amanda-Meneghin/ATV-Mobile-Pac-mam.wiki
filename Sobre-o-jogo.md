@@ -4,7 +4,7 @@
 ## Gameplay
 - O jogador controla o Pac-man e tem como objetivo comer todas as pastilhas dentro do labirinto enquanto foge dos fantasmas Blink, Pinky, Inky e Clyde. Durante o jogo aparece em alguns  cantos no mapa pastilhas especiais, que ao come-la  o jogador poderá caçar os fantasmas.<br>
 
-![](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/gameplay1.png)<br>
+![gameplay1](https://github.com/user-attachments/assets/ac6ea8b1-000f-425c-98d0-803c834c7ecd)<br>
 ## Frutas
 - As frutas aparecem em certo determinado tempo e assim que você come ganhas pontos de acordo com seu nível: Cereja-100, Morango-300, Laranja-500, Maça-700.<br>
 
