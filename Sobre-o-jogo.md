@@ -8,7 +8,7 @@
 ## Frutas
 - As frutas aparecem em certo determinado tempo e assim que você come ganhas pontos de acordo com seu nível: Cereja-100, Morango-300, Laranja-500, Maça-700.<br>
 
-![fruta 1](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta1.png)<br>
+![WhatsApp Image 2024-09-13 at 15 38 16 (2)](https://github.com/user-attachments/assets/63e723a4-70ad-4886-86c9-7cac64f44faa)<br>
 ![fruta 2](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta2.png)<br>
 ![fruta 3](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta3.png)<br>
 ![fruta 4](https://github.com/Amanda-Meneghin/ATV-Mobile-Pac-mam/blob/main/ATV-Pac%20mam/img/fruta4.png)<br>
