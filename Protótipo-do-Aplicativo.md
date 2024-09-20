@@ -27,3 +27,7 @@ Este protótipo irá apresentar as seguintes informações:
 - Nesta tela irá falar um pouco da sua origem.
 
 ![Historia](https://github.com/user-attachments/assets/4f403e95-684c-453a-a7fa-c65de84ce589)<br>
+
+## Atualização
+
+Foi adicionado uma nova tela chamada Estratégias, nela terá três estratégias que você pode usar para ganhar o jogo.
